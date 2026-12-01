@@ -1205,6 +1205,231 @@ const classToCountry = {
 const tooltip = document.getElementById('tooltip');
 let selectedKey = null;
 
+// Portuguese country names, keyed by the map id/class used in researchers{}.
+// Anything missing here falls back to the English name.
+const countryNamesPt = {
+    "Côte d'Ivoire": "Costa do Marfim",
+    "Afghanistan": "Afeganistão",
+    "Albania": "Albânia",
+    "Algeria": "Argélia",
+    "Anguilla": "Anguilla",
+    "Armenia": "Arménia",
+    "Aruba": "Aruba",
+    "Austria": "Áustria",
+    "BQBO": "Países Baixos (Caraíbas)",
+    "Bahrain": "Barém",
+    "Bangladesh": "Bangladesh",
+    "Barbados": "Barbados",
+    "Belarus": "Bielorrússia",
+    "Belgium": "Bélgica",
+    "Belize": "Belize",
+    "Benin": "Benim",
+    "Bermuda": "Bermudas",
+    "Bhutan": "Butão",
+    "Bolívia": "Bolívia",
+    "Bosnia and Herzegovina": "Bósnia e Herzegovina",
+    "Botswana": "Botsuana",
+    "Brazil": "Brasil",
+    "British Virgin Islands": "Ilhas Virgens Britânicas",
+    "Brunei": "Brunei",
+    "Bulgaria": "Bulgária",
+    "Burkina Faso": "Burquina Faso",
+    "Burundi": "Burundi",
+    "Cambodia": "Camboja",
+    "Cameroon": "Camarões",
+    "Central African Republic": "República Centro-Africana",
+    "Chad": "Chade",
+    "Colombia": "Colômbia",
+    "Costa Rica": "Costa Rica",
+    "Croatia": "Croácia",
+    "Cuba": "Cuba",
+    "Curaçao": "Curaçau",
+    "Czech Republic": "Chéquia",
+    "Democratic Republic of the Congo": "República Democrática do Congo",
+    "Djibouti": "Djibuti",
+    "Dominica": "Dominica",
+    "Dominican Republic": "República Dominicana",
+    "Ecuador": "Equador",
+    "Egypt": "Egito",
+    "El Salvador": "El Salvador",
+    "Equatorial Guinea": "Guiné Equatorial",
+    "Eritrea": "Eritreia",
+    "Estonia": "Estónia",
+    "Ethiopia": "Etiópia",
+    "Eustatius": "Santo Eustáquio",
+    "Finland": "Finlândia",
+    "French Guiana": "Guiana Francesa",
+    "Gabon": "Gabão",
+    "Gambia": "Gâmbia",
+    "Georgia": "Geórgia",
+    "Germany": "Alemanha",
+    "Ghana": "Gana",
+    "Greenland": "Gronelândia",
+    "Grenada": "Granada",
+    "Guam": "Guam",
+    "Guatemala": "Guatemala",
+    "Guinea": "Guiné",
+    "Guinea-Bissau": "Guiné-Bissau",
+    "Guyana": "Guiana",
+    "Haiti": "Haiti",
+    "Honduras": "Honduras",
+    "Hungary": "Hungria",
+    "Iceland": "Islândia",
+    "India": "Índia",
+    "Iran": "Irão",
+    "Iraq": "Iraque",
+    "Ireland": "Irlanda",
+    "Jamaica": "Jamaica",
+    "Jordan": "Jordânia",
+    "Kazakhstan": "Cazaquistão",
+    "Kenya": "Quénia",
+    "Kosovo": "Kosovo",
+    "Kuwait": "Kuwait",
+    "Kyrgyzstan": "Quirguistão",
+    "Laos": "Laos",
+    "Latvia": "Letónia",
+    "Lebanon": "Líbano",
+    "Lesotho": "Lesoto",
+    "Liberia": "Libéria",
+    "Libya": "Líbia",
+    "Lithuania": "Lituânia",
+    "Luxembour": "Luxemburgo",
+    "Macedonia": "Macedónia do Norte",
+    "Madagascar": "Madagáscar",
+    "Malawi": "Maláui",
+    "Maldives": "Maldivas",
+    "Mali": "Mali",
+    "Marshall Islands": "Ilhas Marshall",
+    "Martinique": "Martinica",
+    "Mauritania": "Mauritânia",
+    "Mayotte": "Mayotte",
+    "Mexico": "México",
+    "Moldova": "Moldávia",
+    "Mongolia": "Mongólia",
+    "Montenegro": "Montenegro",
+    "Montserrat": "Monserrate",
+    "Morocco": "Marrocos",
+    "Moçambique": "Moçambique",
+    "Myanmar": "Mianmar",
+    "Namibia": "Namíbia",
+    "Nauru": "Nauru",
+    "Nepal": "Nepal",
+    "Netherlands": "Países Baixos",
+    "Nicaragua": "Nicarágua",
+    "Niger": "Níger",
+    "Nigeria": "Nigéria",
+    "North Korea": "Coreia do Norte",
+    "Pakistan": "Paquistão",
+    "Palau": "Palau",
+    "Palestine": "Palestina",
+    "Panama": "Panamá",
+    "Paraguay": "Paraguai",
+    "Peru": "Peru",
+    "Poland": "Polónia",
+    "Portugal": "Portugal",
+    "Qaar": "Catar",
+    "Republic of Congo": "República do Congo",
+    "Reunion": "Reunião",
+    "Romania": "Roménia",
+    "Rwanda": "Ruanda",
+    "SA": "Arábia Saudita",
+    "Saba": "Saba",
+    "Saint Lucia": "Santa Lúcia",
+    "Saint Vicent and the Grenadines": "São Vicente e Granadinas",
+    "Saint-Barthélemy": "São Bartolomeu",
+    "Saint-Martin": "São Martinho",
+    "Senegal": "Senegal",
+    "Serbia": "Sérvia",
+    "Sierra Leone": "Serra Leoa",
+    "Sint Maarten": "São Martinho (Países Baixos)",
+    "Slovakia": "Eslováquia",
+    "Slovenia": "Eslovénia",
+    "Somalia": "Somália",
+    "South Africa": "África do Sul",
+    "South Korea": "Coreia do Sul",
+    "South Sudan": "Sudão do Sul",
+    "Spain": "Espanha",
+    "Sri Lanka": "Sri Lanka",
+    "Sudan": "Sudão",
+    "Suriname": "Suriname",
+    "Swaziland": "Essuatíni",
+    "Sweden": "Suécia",
+    "Switzerland": "Suíça",
+    "Syria": "Síria",
+    "Taiwan": "Taiwan",
+    "Tajikistan": "Tajiquistão",
+    "Tanzania": "Tanzânia",
+    "Thailand": "Tailândia",
+    "Timor-Leste": "Timor-Leste",
+    "Togo": "Togo",
+    "Tunisia": "Tunísia",
+    "Turkmenistan": "Turquemenistão",
+    "Tuvalu": "Tuvalu",
+    "Uganda": "Uganda",
+    "Ukraine": "Ucrânia",
+    "United Arab Emirates": "Emirados Árabes Unidos",
+    "Uruguay": "Uruguai",
+    "Uzebekistan": "Uzbequistão",
+    "Venezuela": "Venezuela",
+    "Vietnam": "Vietname",
+    "Yemen": "Iémen",
+    "Zambia": "Zâmbia",
+    "Zimbabwe": "Zimbabué",
+    "western Sahara": "Sara Ocidental",
+    "American Samoa": "Samoa Americana",
+    "Angola": "Angola",
+    "Antigua and Barbuda": "Antígua e Barbuda",
+    "Argentina": "Argentina",
+    "Australia": "Austrália",
+    "Azerbaijan": "Azerbaijão",
+    "Bahamas": "Baamas",
+    "Canada": "Canadá",
+    "Canary Islands (Spain)": "Ilhas Canárias",
+    "Cape Verde": "Cabo Verde",
+    "Cayman Islands": "Ilhas Caimão",
+    "Chile": "Chile",
+    "China": "China",
+    "Comoros": "Comores",
+    "Cyprus": "Chipre",
+    "Denmark": "Dinamarca",
+    "Faeroe Islands": "Ilhas Faroé",
+    "Falkland Islands": "Ilhas Malvinas",
+    "Federated States of Micronesia": "Micronésia",
+    "Fiji": "Fiji",
+    "France": "França",
+    "French Polynesia": "Polinésia Francesa",
+    "Greece": "Grécia",
+    "Guadeloupe": "Guadalupe",
+    "Indonesia": "Indonésia",
+    "Italy": "Itália",
+    "Japan": "Japão",
+    "Malaysia": "Malásia",
+    "Malta": "Malta",
+    "Mauritius": "Maurícia",
+    "New Caledonia": "Nova Caledónia",
+    "New Zealand": "Nova Zelândia",
+    "Northern Mariana Islands": "Ilhas Marianas do Norte",
+    "Norway": "Noruega",
+    "Oman": "Omã",
+    "Papua New Guinea": "Papua-Nova Guiné",
+    "Philippines": "Filipinas",
+    "Puerto Rico": "Porto Rico",
+    "Russian Federation": "Rússia",
+    "Saint Kitts and Nevis": "São Cristóvão e Neves",
+    "Samoa": "Samoa",
+    "Seychelles": "Seicheles",
+    "Solomon Islands": "Ilhas Salomão",
+    "São Tomé and Principe": "São Tomé e Príncipe",
+    "Tonga": "Tonga",
+    "Trinidad and Tobago": "Trindade e Tobago",
+    "Turkey": "Turquia",
+    "Turks and Caicos Islands": "Ilhas Turcas e Caicos",
+    "United Kingdom": "Reino Unido",
+    "United States Virgin Islands": "Ilhas Virgens Americanas",
+    "United States": "Estados Unidos",
+    "Vanuatu": "Vanuatu"
+};
+
 function getKeyFromEl(el) {
     const id = el.getAttribute('id');
     if (id) return id;
@@ -1213,9 +1438,12 @@ function getKeyFromEl(el) {
     return null;
 }
 
+function countryLabel(key) {
+    if (currentLang() === 'pt' && countryNamesPt[key]) return countryNamesPt[key];
+    return researchers[key] ? researchers[key].label : key;
+}
 function getLabelFromEl(el, key) {
-    if (researchers[key]) return researchers[key].label;
-    return key;
+    return countryLabel(key);
 }
 
 document.querySelectorAll('#map-container svg path').forEach(el => {
@@ -1274,6 +1502,7 @@ let selectedLabel = null;
 function showCountry(key, label) {
     const data = researchers[key];
     const pt = currentLang() === 'pt';
+    label = countryLabel(key);
     selectedLabel = label;
     document.getElementById('country-name').textContent = label;
 
@@ -1311,6 +1540,7 @@ function showCountry(key, label) {
 document.querySelectorAll('.lang-toggle button').forEach(btn => {
     btn.addEventListener('click', () => {
         if (selectedKey) showCountry(selectedKey, selectedLabel);
+        updateStats();
     });
 });
 
@@ -1318,17 +1548,18 @@ function initials(name) {
     return name.split(/\s+/).filter(Boolean).map(w => w[0]).join('').slice(0, 2).toUpperCase();
 }
 
-(function updateStats() {
+function updateStats() {
     let total = 0, countriesWithData = 0, topCountry = '—', topCount = 0;
     Object.entries(researchers).forEach(([id, data]) => {
         const n = data.people.length;
         if (n > 0) { total += n; countriesWithData++; }
-        if (n > topCount) { topCount = n; topCountry = data.label; }
+        if (n > topCount) { topCount = n; topCountry = countryLabel(id); }
     });
     document.getElementById('stat-total').textContent     = total || '—';
     document.getElementById('stat-countries').textContent = countriesWithData || '—';
     document.getElementById('stat-top').textContent       = total > 0 ? topCountry : '—';
-})();
+}
+updateStats();
 </script>
 </body>
 </html>
