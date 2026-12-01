@@ -176,6 +176,26 @@ const researchers = {
 
     ]},
 
+        "Netherlands": { label: "Netherlands", people: [
+
+        {
+            slug: "anselmo",
+            name: "Anselmo José Gonçalves Falorca",
+            role: { en: "PhD Researcher", pt: "Investigador de Doutoramento" },
+            institution: "Leiden Observatory, Leiden University",
+            masters: {
+                en: "Porto University",
+                pt: "Universidade do Porto"
+            },
+            photo: "pics/people/anselmo_fal.png",
+            bio: {
+                en: "I am performing (magneto-)hydrodynamic (MHD) simulations of the upper atmosphere of close-in gas giants to study photoevaporation. I am currently focusing on transit spectroscopy signals using the HeI line, assisted by other possible markers of photoevaporation. These simulations bridge the physical knowledge of atmospheric escape mechanisms to the observational evidence. Supervisors: Prof. Aline Vidotto; email - falorca@strw.leidenuniv.nl",
+                pt: " A minha investigação foca-se em modelar a exosfera the gigantes gasosos que orbitam próximo da sua estrela através de simulações MHD, com o objetivo de estudar o processo de fotoevaporação. De momento estou a usar espectroscopia em transitos de exoplanetas usando a linha HeI, assistida por outras possiveis linhas que sejam marcadores para este processo. Através destas simulações é possível conectar o conhecimento físico de mecanismos para escape atmosférico e observações. Supervisores: Prof. Aline Vidotto; email - falorca@strw.leidenuniv.nl"
+            }
+        },
+
+    ]},
+
     //"Austria": { label: "Austria", people: [
     //    { slug: "joao-ferreira", name: "Dr. João Ferreira", role: "Head Researcher", institution: "University of Vienna — Department of Astrophysics", masters: "", photo: "", bio: "" },
     //]},
@@ -186,7 +206,6 @@ const researchers = {
     "United States": { label: "United States", people: [] },
     "Brazil": { label: "Brazil", people: [] },
     "Chile": { label: "Chile", people: [] },
-    "Netherlands": { label: "Netherlands", people: [] },
     "Italy": { label: "Italy", people: [] },
     "Australia": { label: "Australia", people: [] },
     "Japan": { label: "Japan", people: [] },
