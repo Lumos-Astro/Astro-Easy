@@ -139,6 +139,22 @@ const researchers = {
         },
 
         {
+            slug: "Rafael",
+            name: "Rafael Rianço-Silva",
+            role: { en: "PhD Researcher", pt: "Investigador de Doutoramento" },
+            institution: "Instituto de Astrofísica e Ciências do Espaço; Faculdade de Ciências da Universidade de Lisboa; University College London (London, UK); King's College London (London, UK), Bard College (NY, USA)",
+            masters: {
+                en: "University of Lisbon",
+                pt: "Universidade de Lisboa"
+                    },
+            photo: "pics/people/rafael_rianco-silva.jpg",
+            bio: {
+                en: "My research focuses on current and future observations of planetary atmospheres, both inside and outside the Solar System, using ground- and space-based telescopes and spectroscopy. In particular, I seek to understand the limitations of the observational methods currently used to study the chemistry of these atmospheres, and to develop alternatives that extract the maximum amount of information from these observations. To do so, I also use observations of atmospheres of planets and icy moons in the Solar System, our 'cosmic backyard', as a natural laboratory to calibrate the techniques we use to study exoplanets, new worlds discovered light-years away. Supervisors: Pedro Machado, Giovanna Tinetti, Clara Sousa-Silva; Contact: rdsilva@ciencias.ulisboa.pt",
+                pt: "A minha investigação foca-se nas observações atuais e futuras de atmosferas de planetas dentro e fora do Sistema Solar, com telescópios na Terra e no Espaço, através de espectroscopia. Em particular, procuro entender as limitações dos métodos observacionais atualmente usados para estudar a química destas atmosferas, e desenvolver alternativas que permitam extrair o máximo de informação destas observações. Para tal, tenho também usado observações de atmosferas de planetas e luas geladas do Sistema Solar, o nosso 'quintal cósmico', como um laboratório natural para calibrar as técnicas que usamos para estudar os exoplanetas, novos mundos descobertos a anos-luz de nós. Supervisors: Pedro Machado, Giovanna Tinetti, Clara Sousa-Silva; Contacto: rdsilva@ciencias.ulisboa.pt"
+        }
+        },
+
+        {
             slug: "Telmo-Monteiro",
             name: "Telmo Monteiro",
             role: { en: "PhD Researcher", pt: "Investigador de Doutoramento" },
@@ -195,13 +211,36 @@ const researchers = {
         },
 
     ]},
+    "France": { label: "France", people: [
 
+    {
+        slug: "angela",
+        name: "Ângela Santos",
+        role: { en: "Permanent Researcher", pt: "Investigadora (permanente)" },
+        institution: "CEA Paris-Saclay",
+        phd: {
+            en: "University of Porto",
+            pt: "Universidade do Porto"
+        },
+        masters: {
+            en: "University of Porto",
+            pt: "Universidade do Porto"
+        },
+        photo: "pics/people/angela_santos.jpg",
+        bio: {
+            en: "I work in stellar physics, at the interface between solar and stellar physics and the study of star-planet interactions. In particular, I focus on asteroseismology and on the study of rotation and magnetic activity in solar-type stars. I investigate how these properties evolve over the lifetime of stars and how they influence both stellar evolution and the environment surrounding them. email: angela.santos@cea.fr",
+            pt: "Trabalho em física estelar, na interface entre a física solar e estelar e no estudo das interações estrela-planeta. Em particular, dedico-me à asterossismologia e ao estudo da rotação e da atividade magnética de estrelas do tipo solar. Investigo como estas propriedades evoluem ao longo da vida das estrelas e de que forma influenciam a sua evolução e o ambiente que as rodeia. email: angela.santos@cea.fr"
+        }
+    },
+
+
+
+    ]},
     //"Austria": { label: "Austria", people: [
     //    { slug: "joao-ferreira", name: "Dr. João Ferreira", role: "Head Researcher", institution: "University of Vienna — Department of Astrophysics", masters: "", photo: "", bio: "" },
     //]},
     "United Kingdom": { label: "United Kingdom", people: [] },
     "Germany": { label: "Germany", people: [] },
-    "France": { label: "France", people: [] },
     "Spain": { label: "Spain", people: [] },
     "United States": { label: "United States", people: [] },
     "Brazil": { label: "Brazil", people: [] },
