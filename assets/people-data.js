@@ -233,6 +233,31 @@ const researchers = {
         }
     },
 
+    ]},
+    "Chile": { label: "Chile", people: [
+
+    {
+        slug: "lara",
+        name: "Lara Piscarreta",
+        role: { en: "ESO Fellow - Post-Doctoral Researcher", pt: "ESO Fellow - Investigador de Pós-Doutoramento" },
+        institution: "ESO Vitacura, Santiago, Chile",
+        phd: {
+            en: "ESO Garching, Germany",
+            pt: "ESO Garching, Alemanha"
+        },
+        masters: {
+            en: "Faculty of Science, University of Lisbon",
+            pt: "Faculdade de Ciências da Universidade de Lisboa"
+        },
+
+        photo: "pics/people/lara_piscarreta.jpg",
+        bio: {
+            en: "In general, my research focuses on stellar and substellar formation. During my master's, I characterized brown dwarfs and planetary-mass objects that wander freely through space, without orbiting a star, and which are therefore not classified as planets. Since my PhD, I have been studying the evolution of protoplanetary disks around young low-mass stars. I do this mainly by characterizing mass accretion, the process that links the disk to the star. To do so, I mainly use spectroscopic data from VLT/X-Shooter and photometry from various instruments, such as VST/OmegaCAM and Gaia. I am interested in understanding how different star-forming regions influence the development of protoplanetary disks and, ultimately, of the planetary systems that result from them. email: lara.piscarreto@eso.org",
+            pt: "De um modo geral, a minha investigação centra-se na formação estelar e subestelar. No mestrado, caracterizei anãs castanhas e objetos de massa planetária que vagueiam livremente pelo espaço, sem orbitar uma estrela, e que por isso não são classificados como planetas. Desde o doutoramento, dedico-me ao estudo da evolução de discos protoplanetários em torno de estrelas jovens de baixa massa. Faço isto sobretudo através da caracterização da acreção de massa, o processo que liga o disco à estrela. Para isso, uso principalmente dados espectroscópicos do VLT/X-Shooter e fotometria de vários instrumentos, como o VST/OmegaCAM e o Gaia. Estou interessada em perceber de que forma diferentes regiões de formação estelar influenciam o desenvolvimento dos discos protoplanetários e, em última instância, dos sistemas planetários que deles resultam. email: lara.piscarreto@eso.org"
+        }
+    },
+    
+
 
 
     ]},
@@ -244,7 +269,6 @@ const researchers = {
     "Spain": { label: "Spain", people: [] },
     "United States": { label: "United States", people: [] },
     "Brazil": { label: "Brazil", people: [] },
-    "Chile": { label: "Chile", people: [] },
     "Italy": { label: "Italy", people: [] },
     "Australia": { label: "Australia", people: [] },
     "Japan": { label: "Japan", people: [] },
