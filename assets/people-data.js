@@ -234,6 +234,7 @@ const researchers = {
     },
 
     ]},
+
     "Chile": { label: "Chile", people: [
 
     {
@@ -255,10 +256,34 @@ const researchers = {
             en: "In general, my research focuses on stellar and substellar formation. During my master's, I characterized brown dwarfs and planetary-mass objects that wander freely through space, without orbiting a star, and which are therefore not classified as planets. Since my PhD, I have been studying the evolution of protoplanetary disks around young low-mass stars. I do this mainly by characterizing mass accretion, the process that links the disk to the star. To do so, I mainly use spectroscopic data from VLT/X-Shooter and photometry from various instruments, such as VST/OmegaCAM and Gaia. I am interested in understanding how different star-forming regions influence the development of protoplanetary disks and, ultimately, of the planetary systems that result from them. email: lara.piscarreto@eso.org",
             pt: "De um modo geral, a minha investigação centra-se na formação estelar e subestelar. No mestrado, caracterizei anãs castanhas e objetos de massa planetária que vagueiam livremente pelo espaço, sem orbitar uma estrela, e que por isso não são classificados como planetas. Desde o doutoramento, dedico-me ao estudo da evolução de discos protoplanetários em torno de estrelas jovens de baixa massa. Faço isto sobretudo através da caracterização da acreção de massa, o processo que liga o disco à estrela. Para isso, uso principalmente dados espectroscópicos do VLT/X-Shooter e fotometria de vários instrumentos, como o VST/OmegaCAM e o Gaia. Estou interessada em perceber de que forma diferentes regiões de formação estelar influenciam o desenvolvimento dos discos protoplanetários e, em última instância, dos sistemas planetários que deles resultam. email: lara.piscarreto@eso.org"
         }
+
     },
-    
+
+    ]},
 
 
+    "Italy": { label: "Italy", people: [
+
+    {
+        slug: "duarte",
+        name: "Duarte Muñoz Santos",
+        role: { en: "Postdoctoral Researcher", pt: "Investigador de Pós-Doutoramento" },
+        institution: "Observatório Astronómico de Trieste, Trieste, Itália",
+        phd: {
+            en: "Astrophysics Laboratory of Marseille, Marseille, France",
+            pt: "Laboratório de Astrofísica de Marselha, Marselha, França"
+        },
+        masters: {
+            en: "Faculty of Sciences of the University of Lisbon",
+            pt: "Faculdade de Ciências da Universidade de Lisboa"
+        },
+
+        photo: "pics/people/duarte_munoz_santos.jpeg",
+        bio: {
+            en: "My specialisation lies in the study of the evolution of galaxies, namely through spectroscopy. In the optical, I attempted to disentangle which galaxies are actively forming stars from those that have a supermassive black hole that is accreting matter, by studying emission lines of hydrogen and metals (such as nitrogen and oxygen). In the ultraviolet, I studied the absorption of hydrogen lines, in order to study the inter- and circumgalactic gas and understand the structure and composition of these media in various epochs of the Universe. I mainly used data from surveys such as SDSS or DESI, where a large number of objects are available and statistical tools are needed to understand the physical properties of these systems. email: duarte.santos@lam.fr",
+            pt: "A minha área de especialização é o estudo da evolução das galáxias, nomeadamente através de espetroscopia. Estudei a emissão no ótico destes objetos, para tentar distinguir galáxias que ainda estão ativamente a formar estrelas das que têm um buraco negro supermassivo que está a acretar matéria, através da análise de hidrogénio e alguns metais (como azoto e oxigénio). Mais recentemente, concentrei-me em perceber o gás inter- e circumgalático através do estudo da absorção de hidrogénio no ultravioleta, para perceber a estrutura e a composição deste meio em várias épocas do Universo. Uso principalmente dados de instrumentos como o SDSS e DESI, onde temos um grande número de objetos por estudar e ferramentas estatísticas são necessárias para perceber as propriedades físicas destes sistemas. email: duarte.santos@lam.fr"
+        }
+    },
 
     ]},
     //"Austria": { label: "Austria", people: [
@@ -269,7 +294,6 @@ const researchers = {
     "Spain": { label: "Spain", people: [] },
     "United States": { label: "United States", people: [] },
     "Brazil": { label: "Brazil", people: [] },
-    "Italy": { label: "Italy", people: [] },
     "Australia": { label: "Australia", people: [] },
     "Japan": { label: "Japan", people: [] },
     // ADD MORE:
