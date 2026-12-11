@@ -74,6 +74,12 @@
             background: var(--magenta); color: #fff; border: none; cursor: pointer;
         }
         #lightbox-close:hover, #lightbox-close:focus-visible { background: #fff; color: var(--magenta); }
+        /* ── NEW DROP: two product photos topped ── */
+        .drop-grid { grid-template-columns: 1fr 1fr; }
+        .drop-pics { display: flex; flex-direction: column; gap: 16px; }
+        .drop-pics .img-box { min-height: 340px; }
+        .drop-pics .img-box img { width: 100%; height: auto; }
+        @media (max-width: 800px) { .drop-grid { grid-template-columns: 1fr; } }
     </style>
 </head>
 <body>
@@ -134,12 +140,48 @@
         </div>
     </div>
 
+        <!-- NEW DROP: ASTROPHYSICS HOODIE -->
+    <div class="section-label reveal" style="margin-top: 54px;" data-en="// New Drop" data-pt="// Novo Lançamento">// New Drop</div>
+    <div class="featured-news reveal">
+        <div class="featured-badge" data-en="★ Orders open" data-pt="★ Encomendas abertas">★ Orders open</div>
+        <div class="featured-grid drop-grid">
+            <div class="featured-text">
+                <div class="headline" data-en="Astrophysics Hoodie — Embroidered" data-pt="Hoodie de Astrofísica — Bordada">Astrophysics Hoodie — Embroidered</div>
+                <span class="tag tag-open" data-en="Orders Open" data-pt="Encomendas Abertas">Orders Open</span>
+                <p data-en="Our new astrophysics hoodie is here, with an embroidered design, in black or white. Fill in the form to place your order!" data-pt="O novo hoodie de Astrofísica chegou, com design bordado, em preto ou branco. Preenche o formulário para fazeres a tua encomenda!">Our new astrophysics hoodie is here, with an embroidered design, in black or white. Fill in the form to place your order!</p>
+                <div class="table-wrap"><table>
+                    <thead><tr><th data-en="Colours" data-pt="Cores">Colours</th><th data-en="Finish" data-pt="Acabamento">Finish</th><th data-en="Price" data-pt="Preço">Price</th></tr></thead>
+                    <tbody><tr><td data-en="Black / White" data-pt="Preto / Branco">Black / White</td><td data-en="Embroidered" data-pt="Bordado">Embroidered</td><td>24€</td></tr></tbody>
+                </table></div>
+                <!-- ▼ Paste the Google Forms link in href below ▼ -->
+                <a class="cta-link" href="https://docs.google.com/forms/d/e/1FAIpQLSdDbBaE4cenU-DHaL8en6wf5tTZGInuDUD-4Q95i3RhT01UIw/viewform?usp=preview" target="_blank" rel="noopener"><span data-en="→ Order yours!" data-pt="→ Encomenda a tua!">→ Order yours!</span></a>
+            </div>
+            <div class="drop-pics">
+                <div class="img-box"><img src="pics/merch/hoodie_black267.png" alt="Astrophysics Hoodie — Black"></div>
+                <div class="img-box"><img src="pics/merch/hoodie_white_267.png" alt="Astrophysics Hoodie — White"></div>
+            </div>
+        </div>
+    </div>
+
     <!-- PAST + UPCOMING PROJECTS — rolling belt -->
     <div class="section-label reveal" style="margin-top: 54px;" data-en="// Projects &amp; Drops" data-pt="// Projetos e Lançamentos">// Projects &amp; Drops</div>
     <div class="ticker-hint reveal" data-en="Everything we've sold so far, circulating below — hover or tab into a card to pause it." data-pt="Tudo o que já vendemos, a circular abaixo — passa o rato ou navega até um cartão para o pausar.">Everything we've sold so far, circulating below — hover or tab into a card to pause it.</div>
 
     <div class="ticker-wrap reveal">
         <div class="ticker-track">
+
+            <!-- ASTROPHYSICS HOODIE (NEW) -->
+            <div class="ticker-card">
+                <div class="img-box"><img src="pics/merch/hoodie_black267.png" alt="Astrophysics Hoodie"></div>
+                <div class="headline" data-en="Astrophysics Hoodie — Embroidered" data-pt="Hoodie de Astrofísica — Bordada">Astrophysics Hoodie — Embroidered</div>
+                <span class="tag tag-open" data-en="Orders Open" data-pt="Encomendas Abertas">Orders Open</span>
+                <p data-en="Embroidered design, in black or white. Orders are open now!" data-pt="Design bordado, em preto ou branco. As encomendas já estão abertas!">Embroidered design, in black or white. Orders are open now!</p>
+                <div class="table-wrap"><table>
+                    <thead><tr><th data-en="Colours" data-pt="Cores">Colours</th><th data-en="Finish" data-pt="Acabamento">Finish</th><th data-en="Price" data-pt="Preço">Price</th></tr></thead>
+                    <tbody><tr><td data-en="Black / White" data-pt="Preto / Branco">Black / White</td><td data-en="Embroidered" data-pt="Bordado">Embroidered</td><td>24€</td></tr></tbody>
+                </table></div>
+                <a class="cta-link" href="https://docs.google.com/forms/d/e/1FAIpQLSdDbBaE4cenU-DHaL8en6wf5tTZGInuDUD-4Q95i3RhT01UIw/viewform?usp=preview" target="_blank" rel="noopener"><span data-en="→ Order yours!" data-pt="→ Encomenda a tua!">→ Order yours!</span></a>
+            </div>
 
             <!-- T-SHIRT 2024/2025 -->
             <div class="ticker-card">
@@ -175,6 +217,17 @@
             </div>
 
             <!-- duplicate set for a seamless loop -->
+            <div class="ticker-card" aria-hidden="true">
+                <div class="img-box"><img src="pics/merch/hoodie_black267.png" alt="Astrophysics Hoodie"></div>
+                <div class="headline" data-en="Astrophysics Hoodie — Embroidered" data-pt="Hoodie de Astrofísica — Bordada">Astrophysics Hoodie — Embroidered</div>
+                <span class="tag tag-open" data-en="Orders Open" data-pt="Encomendas Abertas">Orders Open</span>
+                <p data-en="Embroidered design, in black or white. Orders are open now!" data-pt="Design bordado, em preto ou branco. As encomendas já estão abertas!">Embroidered design, in black or white. Orders are open now!</p>
+                <div class="table-wrap"><table>
+                    <thead><tr><th data-en="Colours" data-pt="Cores">Colours</th><th data-en="Finish" data-pt="Acabamento">Finish</th><th data-en="Price" data-pt="Preço">Price</th></tr></thead>
+                    <tbody><tr><td data-en="Black / White" data-pt="Preto / Branco">Black / White</td><td data-en="Embroidered" data-pt="Bordado">Embroidered</td><td>24€</td></tr></tbody>
+                </table></div>
+                <a class="cta-link" href="GOOGLE_FORMS_LINK_HERE" target="_blank" rel="noopener" tabindex="-1"><span data-en="→ Order yours!" data-pt="→ Encomenda a tua!">→ Order yours!</span></a>
+            </div>
             <div class="ticker-card" aria-hidden="true">
                 <div class="img-box"><img src="pics/merch/Tshirt_2425.jpg" alt="OSCAR T-shirt 2024/2025"></div>
                 <div class="headline" data-en="OSCAR T-Shirt — 2024/2025" data-pt="T-shirt OSCAR — 2024/2025">OSCAR T-Shirt — 2024/2025</div>
