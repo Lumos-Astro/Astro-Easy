@@ -284,12 +284,57 @@ const researchers = {
             pt: "A minha área de especialização é o estudo da evolução das galáxias, nomeadamente através de espetroscopia. Estudei a emissão no ótico destes objetos, para tentar distinguir galáxias que ainda estão ativamente a formar estrelas das que têm um buraco negro supermassivo que está a acretar matéria, através da análise de hidrogénio e alguns metais (como azoto e oxigénio). Mais recentemente, concentrei-me em perceber o gás inter- e circumgalático através do estudo da absorção de hidrogénio no ultravioleta, para perceber a estrutura e a composição deste meio em várias épocas do Universo. Uso principalmente dados de instrumentos como o SDSS e DESI, onde temos um grande número de objetos por estudar e ferramentas estatísticas são necessárias para perceber as propriedades físicas destes sistemas. email: duarte.santos@lam.fr"
         }
     },
+    ]},
+
+    "United Kingdom": { label: "United Kingdom", people: [
+
+    {
+        slug: "joao-mendonca",
+        name: "João Manuel Mendonça",
+        role: { en: "Associate Professor", pt: "Professor Associado" },
+        institution: "Universidade de Southampton, Southampton, Reino Unido",
+        phd: {
+            en: "University of Oxford, Oxford, United Kingdom",
+            pt: "Universidade de Oxford, Oxford, Reino Unido"
+        },
+        masters: {
+            en: "University of Lisbon, Lisbon, Portugal",
+            pt: "Universidade de Lisboa, Lisboa, Portugal"
+        },
+
+        photo: "pics/people/Joao_Mendonca.png",
+        bio: {
+            en: "My research focuses on the dynamics and evolution of the climates of the Earth, the planets of the Solar System and exoplanets. I develop computational climate models, including OASIS, to study atmospheric circulation and heat redistribution and to interpret observations of planetary atmospheres. email: J.Mendonca@soton.ac.uk",
+            pt: "A minha investigação centra-se na dinâmica e na evolução dos climas da Terra, dos planetas do Sistema Solar e dos exoplanetas. Desenvolvo modelos computacionais de clima, incluindo o OASIS, para estudar a circulação atmosférica e a redistribuição de calor e interpretar observações de atmosferas planetárias. email: J.Mendonca@soton.ac.uk"
+        }
+    },
+
+    {
+        slug: "sandra",
+        name: "Sandra Raimundo",
+        role: { en: "Associate Professor", pt: "Professora Associada" },
+        institution: "Universidade de Southampton, Southampton, Reino Unido",
+        phd: {
+            en: "University of Cambridge, Cambridge, United Kingdom",
+            pt: "Universidade de Cambridge, Cambridge, Reino Unido"
+        },
+        masters: {
+            en: "University of Lisbon, Lisbon, Portugal",
+            pt: "Universidade de Lisboa, Lisboa, Portugal"
+        },
+
+        photo: "pics/people/Sraimundo.png",
+        bio: {
+            en: "My research focuses on the physical properties of supermassive black holes. Through observations and theoretical models, I characterise the interaction between black holes and galaxies and the effect of this interaction on the growth of black holes. email: s.raimundo@soton.ac.uk",
+            pt: "A minha investigação é focada nas propriedades físicas dos buracos negros supermassivos. Através de observações e modelos teóricos, caracterizo a interacção entre os buracos negros e as galáxias e o efeito desta interacção no crescimento dos buracos negros. email: s.raimundo@soton.ac.uk"
+        }
+    },
 
     ]},
+
     //"Austria": { label: "Austria", people: [
     //    { slug: "joao-ferreira", name: "Dr. João Ferreira", role: "Head Researcher", institution: "University of Vienna — Department of Astrophysics", masters: "", photo: "", bio: "" },
     //]},
-    "United Kingdom": { label: "United Kingdom", people: [] },
     "Germany": { label: "Germany", people: [] },
     "Spain": { label: "Spain", people: [] },
     "United States": { label: "United States", people: [] },
